@@ -1,0 +1,478 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "naming_series:",
+ "creation": "2026-12-12 09:22:20.517066",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_ticket",
+  "naming_series",
+  "summary_html",
+  "subject",
+  "ticket_type",
+  "category",
+  "cb_1",
+  "status",
+  "priority",
+  "sla_status",
+  "cb_2",
+  "raised_by",
+  "raised_by_name",
+  "opened_on",
+  "sb_desc",
+  "description",
+  "sb_ctx",
+  "page_route",
+  "reference_doctype",
+  "reference_name",
+  "cb_ctx",
+  "client_info",
+  "tab_conversation",
+  "conversation_html",
+  "tab_handling",
+  "team",
+  "assigned_to",
+  "assigned_to_name",
+  "cb_h1",
+  "response_by",
+  "first_responded_on",
+  "resolution_by",
+  "cb_h2",
+  "resolved_on",
+  "closed_on",
+  "paused_on",
+  "paused_minutes",
+  "response_minutes",
+  "resolution_minutes",
+  "sb_res",
+  "resolution_details",
+  "kb_article",
+  "merged_into",
+  "sb_fb",
+  "rating",
+  "cb_fb",
+  "feedback",
+  "sb_meta",
+  "last_reply_on",
+  "last_reply_by",
+  "replies",
+  "cb_m",
+  "user_unread",
+  "agent_unread",
+  "reopen_count",
+  "via_widget"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_ticket",
+   "fieldtype": "Tab Break",
+   "label": "Ticket"
+  },
+  {
+   "default": "HD-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series",
+   "options": "HD-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "summary_html",
+   "fieldtype": "HTML",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "subject",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Subject",
+   "reqd": 1
+  },
+  {
+   "default": "Functional",
+   "fieldname": "ticket_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Type",
+   "options": "Functional\nTechnical",
+   "reqd": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Topic",
+   "options": "HelpDesk Topic"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Open\nIn Progress\nWaiting on User\nResolved\nClosed",
+   "search_index": 1
+  },
+  {
+   "default": "Medium",
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Priority",
+   "options": "Low\nMedium\nHigh\nUrgent"
+  },
+  {
+   "default": "On Track",
+   "fieldname": "sla_status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Target Status",
+   "options": "On Track\nMet\nBreached\nPaused",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "__user",
+   "fieldname": "raised_by",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Raised By",
+   "options": "User",
+   "search_index": 1
+  },
+  {
+   "fetch_from": "raised_by.full_name",
+   "fieldname": "raised_by_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Raised By Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "opened_on",
+   "fieldtype": "Datetime",
+   "label": "Opened On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_desc",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description",
+   "reqd": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sb_ctx",
+   "fieldtype": "Section Break",
+   "label": "Where it happened"
+  },
+  {
+   "fieldname": "page_route",
+   "fieldtype": "Data",
+   "label": "Screen / Route",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "label": "Document Type",
+   "options": "DocType",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference_name",
+   "fieldtype": "Dynamic Link",
+   "label": "Document",
+   "options": "reference_doctype",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_ctx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client_info",
+   "fieldtype": "Small Text",
+   "label": "Browser & Screen",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tab_conversation",
+   "fieldtype": "Tab Break",
+   "label": "Conversation"
+  },
+  {
+   "fieldname": "conversation_html",
+   "fieldtype": "HTML",
+   "label": "Conversation"
+  },
+  {
+   "fieldname": "tab_handling",
+   "fieldtype": "Tab Break",
+   "label": "Handling"
+  },
+  {
+   "fieldname": "team",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Team",
+   "options": "HelpDesk Team"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Assigned To",
+   "options": "User",
+   "search_index": 1
+  },
+  {
+   "fetch_from": "assigned_to.full_name",
+   "fieldname": "assigned_to_name",
+   "fieldtype": "Data",
+   "label": "Agent Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_h1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "response_by",
+   "fieldtype": "Datetime",
+   "label": "First Response Due",
+   "read_only": 1
+  },
+  {
+   "fieldname": "first_responded_on",
+   "fieldtype": "Datetime",
+   "label": "First Responded On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "resolution_by",
+   "fieldtype": "Datetime",
+   "label": "Resolution Due",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_h2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "resolved_on",
+   "fieldtype": "Datetime",
+   "label": "Resolved On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "closed_on",
+   "fieldtype": "Datetime",
+   "label": "Closed On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paused_on",
+   "fieldtype": "Datetime",
+   "hidden": 1,
+   "label": "Clock Paused On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paused_minutes",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Paused Minutes",
+   "read_only": 1
+  },
+  {
+   "fieldname": "response_minutes",
+   "fieldtype": "Int",
+   "label": "First Response (Minutes)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "resolution_minutes",
+   "fieldtype": "Int",
+   "label": "Resolution Time (Minutes)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_res",
+   "fieldtype": "Section Break",
+   "label": "Resolution"
+  },
+  {
+   "fieldname": "resolution_details",
+   "fieldtype": "Text Editor",
+   "label": "Resolution / Root Cause"
+  },
+  {
+   "fieldname": "kb_article",
+   "fieldtype": "Link",
+   "label": "Knowledge Base Article",
+   "options": "HelpDesk Article",
+   "read_only": 1
+  },
+  {
+   "fieldname": "merged_into",
+   "fieldtype": "Link",
+   "label": "Merged Into",
+   "options": "HelpDesk Ticket",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_fb",
+   "fieldtype": "Section Break",
+   "label": "User Feedback"
+  },
+  {
+   "fieldname": "rating",
+   "fieldtype": "Rating",
+   "label": "Rating",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_fb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "feedback",
+   "fieldtype": "Small Text",
+   "label": "Feedback",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sb_meta",
+   "fieldtype": "Section Break",
+   "label": "Tracking"
+  },
+  {
+   "fieldname": "last_reply_on",
+   "fieldtype": "Datetime",
+   "label": "Last Reply On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_reply_by",
+   "fieldtype": "Link",
+   "label": "Last Reply By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "replies",
+   "fieldtype": "Int",
+   "label": "Replies",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_m",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user_unread",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Unread by User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "agent_unread",
+   "fieldtype": "Check",
+   "label": "Unread by Agent",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reopen_count",
+   "fieldtype": "Int",
+   "label": "Reopened",
+   "read_only": 1
+  },
+  {
+   "fieldname": "via_widget",
+   "fieldtype": "Check",
+   "label": "Raised from Help Button",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-12 09:22:20.517066",
+ "modified_by": "Administrator",
+ "module": "HelpDesk",
+ "name": "HelpDesk Ticket",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HelpDesk Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HelpDesk Agent",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "print": 1,
+   "read": 1,
+   "report": 0,
+   "role": "All"
+  }
+ ],
+ "search_fields": "subject,raised_by_name,status",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "subject",
+ "track_changes": 1
+}

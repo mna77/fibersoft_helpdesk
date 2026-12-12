@@ -1,0 +1,789 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-12 09:22:20.517066",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_button",
+  "preview_html",
+  "sb_btn",
+  "enable_widget",
+  "button_icon",
+  "button_logo",
+  "button_label",
+  "cb_btn1",
+  "button_shape",
+  "button_size",
+  "cb_btn2",
+  "button_opacity",
+  "z_index",
+  "sb_btn_pos",
+  "button_position",
+  "panel_side",
+  "cb_pos1",
+  "offset_x",
+  "offset_y",
+  "cb_pos2",
+  "allow_drag",
+  "remember_drag",
+  "sb_btn_mobile",
+  "show_on_mobile",
+  "mobile_display",
+  "mobile_breakpoint",
+  "cb_mob",
+  "mobile_size",
+  "mobile_offset",
+  "sb_btn_show",
+  "entrance_animation",
+  "show_delay",
+  "hide_on_scroll",
+  "cb_show",
+  "user_can_dismiss",
+  "show_on_routes",
+  "sb_btn_beh",
+  "show_badge",
+  "pulse_on_unread",
+  "show_tooltip",
+  "cb_beh",
+  "keyboard_shortcut",
+  "hide_for_agents",
+  "hide_on_routes",
+  "tab_access",
+  "visibility",
+  "roles",
+  "excluded_users",
+  "sb_perm",
+  "allow_attachments",
+  "max_attachment_mb",
+  "allow_priority",
+  "cb_perm",
+  "allow_reopen",
+  "reopen_days",
+  "allow_rating",
+  "show_kb",
+  "tab_theme",
+  "theme_preset",
+  "primary_color",
+  "accent_color",
+  "header_style",
+  "cb_th1",
+  "font_family",
+  "load_web_font",
+  "corner_style",
+  "cb_th2",
+  "panel_size",
+  "density",
+  "topic_style",
+  "tab_general",
+  "widget_title",
+  "welcome_text",
+  "show_welcome",
+  "cb_g",
+  "default_tab",
+  "capture_context",
+  "success_message",
+  "sb_defaults",
+  "default_priority",
+  "default_team",
+  "setup_html",
+  "tab_notify",
+  "sb_rt",
+  "realtime_toast",
+  "play_sound",
+  "sound",
+  "cb_rt",
+  "desktop_notifications",
+  "toast_seconds",
+  "sb_events",
+  "notify_agents_new",
+  "notify_agents_reply",
+  "notify_agents_assign",
+  "cb_ev",
+  "notify_user_reply",
+  "notify_user_status",
+  "notify_managers_on_breach",
+  "sb_mail",
+  "notify_email",
+  "tab_assign",
+  "auto_assign",
+  "assignment_rule",
+  "sla_rules",
+  "pause_sla_on_waiting",
+  "auto_close_days"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_button",
+   "fieldtype": "Tab Break",
+   "label": "Help Button"
+  },
+  {
+   "fieldname": "preview_html",
+   "fieldtype": "HTML",
+   "label": "Live Preview"
+  },
+  {
+   "fieldname": "sb_btn",
+   "fieldtype": "Section Break",
+   "label": "Button"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_widget",
+   "fieldtype": "Check",
+   "label": "Show Help Button"
+  },
+  {
+   "default": "help-circle",
+   "fieldname": "button_icon",
+   "fieldtype": "Select",
+   "label": "Icon",
+   "options": "help-circle\nmessage-circle\nheadphones\nlife-buoy\nsparkles\nmessage-square\nzap"
+  },
+  {
+   "fieldname": "button_logo",
+   "fieldtype": "Attach Image",
+   "label": "Custom Logo (replaces icon)"
+  },
+  {
+   "default": "Help",
+   "description": "Shown as tooltip, or next to the icon when the shape is Pill",
+   "fieldname": "button_label",
+   "fieldtype": "Data",
+   "label": "Label"
+  },
+  {
+   "fieldname": "cb_btn1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Circle",
+   "fieldname": "button_shape",
+   "fieldtype": "Select",
+   "label": "Shape",
+   "options": "Circle\nRounded Square\nPill with Label\nSide Tab"
+  },
+  {
+   "default": "Medium",
+   "fieldname": "button_size",
+   "fieldtype": "Select",
+   "label": "Size",
+   "options": "Small\nMedium\nLarge"
+  },
+  {
+   "fieldname": "cb_btn2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "100",
+   "fieldname": "button_opacity",
+   "fieldtype": "Percent",
+   "label": "Opacity when Idle"
+  },
+  {
+   "default": "1040",
+   "description": "Raise it if another floating widget covers the button",
+   "fieldname": "z_index",
+   "fieldtype": "Int",
+   "label": "Stacking Level (z-index)"
+  },
+  {
+   "fieldname": "sb_btn_pos",
+   "fieldtype": "Section Break",
+   "label": "Position"
+  },
+  {
+   "default": "Bottom Right",
+   "fieldname": "button_position",
+   "fieldtype": "Select",
+   "label": "Position on Screen",
+   "options": "Bottom Right\nBottom Left\nBottom Center\nTop Right\nTop Left\nMiddle Right\nMiddle Left"
+  },
+  {
+   "default": "Same Side as Button",
+   "fieldname": "panel_side",
+   "fieldtype": "Select",
+   "label": "Open Panel On",
+   "options": "Same Side as Button\nRight\nLeft"
+  },
+  {
+   "fieldname": "cb_pos1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "22",
+   "fieldname": "offset_x",
+   "fieldtype": "Int",
+   "label": "Distance from Side (px)"
+  },
+  {
+   "default": "22",
+   "fieldname": "offset_y",
+   "fieldtype": "Int",
+   "label": "Distance from Top / Bottom (px)"
+  },
+  {
+   "fieldname": "cb_pos2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Each user can move it anywhere; double-click it to put it back",
+   "fieldname": "allow_drag",
+   "fieldtype": "Check",
+   "label": "Let Users Drag the Button"
+  },
+  {
+   "default": "1",
+   "depends_on": "allow_drag",
+   "fieldname": "remember_drag",
+   "fieldtype": "Check",
+   "label": "Remember Dragged Position"
+  },
+  {
+   "fieldname": "sb_btn_mobile",
+   "fieldtype": "Section Break",
+   "label": "Mobile & Small Screens"
+  },
+  {
+   "default": "1",
+   "description": "Turn off to hide the help button on phones and small screens. Ctrl + / still opens help on a keyboard",
+   "fieldname": "show_on_mobile",
+   "fieldtype": "Check",
+   "label": "Show Help Button on Mobile"
+  },
+  {
+   "default": "Bottom Right",
+   "depends_on": "show_on_mobile",
+   "fieldname": "mobile_display",
+   "fieldtype": "Select",
+   "label": "Position on Mobile",
+   "options": "Same as Desktop\nBottom Right\nBottom Left\nBottom Center"
+  },
+  {
+   "default": "768",
+   "fieldname": "mobile_breakpoint",
+   "fieldtype": "Int",
+   "label": "Small Screen Below Width (px)"
+  },
+  {
+   "fieldname": "cb_mob",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Small",
+   "depends_on": "show_on_mobile",
+   "fieldname": "mobile_size",
+   "fieldtype": "Select",
+   "label": "Size on Mobile",
+   "options": "Same as Desktop\nSmall\nMedium\nLarge"
+  },
+  {
+   "default": "14",
+   "depends_on": "show_on_mobile",
+   "fieldname": "mobile_offset",
+   "fieldtype": "Int",
+   "label": "Distance from Edges on Mobile (px)"
+  },
+  {
+   "fieldname": "sb_btn_show",
+   "fieldtype": "Section Break",
+   "label": "When to Show"
+  },
+  {
+   "default": "Pop",
+   "fieldname": "entrance_animation",
+   "fieldtype": "Select",
+   "label": "Entrance Animation",
+   "options": "None\nFade In\nSlide Up\nPop\nBounce"
+  },
+  {
+   "default": "0",
+   "description": "Wait a little after the page loads",
+   "fieldname": "show_delay",
+   "fieldtype": "Int",
+   "label": "Show After (seconds)"
+  },
+  {
+   "description": "Comes back when the user scrolls up or stops",
+   "fieldname": "hide_on_scroll",
+   "fieldtype": "Check",
+   "label": "Hide while Scrolling Down"
+  },
+  {
+   "fieldname": "cb_show",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "A small x on hover hides it until the next login; Ctrl + / still opens help",
+   "fieldname": "user_can_dismiss",
+   "fieldtype": "Check",
+   "label": "Users Can Hide the Button"
+  },
+  {
+   "description": "One route prefix per line, e.g. sales-invoice. Leave empty to show everywhere",
+   "fieldname": "show_on_routes",
+   "fieldtype": "Small Text",
+   "label": "Only Show on These Screens"
+  },
+  {
+   "fieldname": "sb_btn_beh",
+   "fieldtype": "Section Break",
+   "label": "Behaviour"
+  },
+  {
+   "default": "1",
+   "fieldname": "show_badge",
+   "fieldtype": "Check",
+   "label": "Show Unread Badge"
+  },
+  {
+   "default": "1",
+   "fieldname": "pulse_on_unread",
+   "fieldtype": "Check",
+   "label": "Pulse when there is a New Reply"
+  },
+  {
+   "default": "1",
+   "fieldname": "show_tooltip",
+   "fieldtype": "Check",
+   "label": "Show Tooltip on Hover"
+  },
+  {
+   "fieldname": "cb_beh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "keyboard_shortcut",
+   "fieldtype": "Check",
+   "label": "Open with Ctrl + / (Cmd + /)"
+  },
+  {
+   "description": "Agents use the Support Desk instead",
+   "fieldname": "hide_for_agents",
+   "fieldtype": "Check",
+   "label": "Hide Button for Support Agents"
+  },
+  {
+   "description": "One route prefix per line, e.g. point-of-sale or print",
+   "fieldname": "hide_on_routes",
+   "fieldtype": "Small Text",
+   "label": "Hide on These Screens"
+  },
+  {
+   "fieldname": "tab_access",
+   "fieldtype": "Tab Break",
+   "label": "User Access"
+  },
+  {
+   "default": "All Logged-in Users",
+   "fieldname": "visibility",
+   "fieldtype": "Select",
+   "label": "Who Can Use the Help Desk",
+   "options": "All Logged-in Users\nOnly Selected Roles\nEveryone Except Selected Roles"
+  },
+  {
+   "depends_on": "eval:doc.visibility!='All Logged-in Users'",
+   "fieldname": "roles",
+   "fieldtype": "Table MultiSelect",
+   "label": "Roles",
+   "options": "HelpDesk Allowed Role"
+  },
+  {
+   "fieldname": "excluded_users",
+   "fieldtype": "Table MultiSelect",
+   "label": "Never Show To These Users",
+   "options": "HelpDesk Excluded User"
+  },
+  {
+   "fieldname": "sb_perm",
+   "fieldtype": "Section Break",
+   "label": "What Users Can Do"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_attachments",
+   "fieldtype": "Check",
+   "label": "Allow Attachments & Screenshots"
+  },
+  {
+   "default": "10",
+   "depends_on": "allow_attachments",
+   "fieldname": "max_attachment_mb",
+   "fieldtype": "Int",
+   "label": "Max File Size (MB)"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_priority",
+   "fieldtype": "Check",
+   "label": "Let Users Choose Urgency"
+  },
+  {
+   "fieldname": "cb_perm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_reopen",
+   "fieldtype": "Check",
+   "label": "Let Users Reopen Resolved Tickets"
+  },
+  {
+   "default": "7",
+   "depends_on": "allow_reopen",
+   "fieldname": "reopen_days",
+   "fieldtype": "Int",
+   "label": "Reopen Within (Days)"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_rating",
+   "fieldtype": "Check",
+   "label": "Ask for a Rating after Resolution"
+  },
+  {
+   "default": "1",
+   "fieldname": "show_kb",
+   "fieldtype": "Check",
+   "label": "Show Help Articles Tab"
+  },
+  {
+   "fieldname": "tab_theme",
+   "fieldtype": "Tab Break",
+   "label": "Appearance"
+  },
+  {
+   "default": "Modern Neutral",
+   "description": "Modern Neutral matches the v16 desk look",
+   "fieldname": "theme_preset",
+   "fieldtype": "Select",
+   "label": "Theme",
+   "options": "Modern Neutral\nViolet\nOcean\nEmerald\nSunset\nRose\nMidnight\nCustom"
+  },
+  {
+   "depends_on": "eval:doc.theme_preset=='Custom'",
+   "fieldname": "primary_color",
+   "fieldtype": "Color",
+   "label": "Primary Colour"
+  },
+  {
+   "depends_on": "eval:doc.theme_preset=='Custom'",
+   "fieldname": "accent_color",
+   "fieldtype": "Color",
+   "label": "Accent Colour"
+  },
+  {
+   "default": "Light",
+   "fieldname": "header_style",
+   "fieldtype": "Select",
+   "label": "Panel Header",
+   "options": "Light\nSolid\nGradient"
+  },
+  {
+   "fieldname": "cb_th1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "System Default",
+   "fieldname": "font_family",
+   "fieldtype": "Select",
+   "label": "Font",
+   "options": "System Default\nInter\nPoppins\nRoboto\nNunito\nOpen Sans\nLato"
+  },
+  {
+   "description": "Needed for fonts not installed on users' computers",
+   "fieldname": "load_web_font",
+   "fieldtype": "Check",
+   "label": "Load Font from the Web"
+  },
+  {
+   "default": "Rounded",
+   "fieldname": "corner_style",
+   "fieldtype": "Select",
+   "label": "Corners",
+   "options": "Sharp\nRounded\nExtra Rounded"
+  },
+  {
+   "fieldname": "cb_th2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Standard",
+   "fieldname": "panel_size",
+   "fieldtype": "Select",
+   "label": "Panel Size",
+   "options": "Compact\nStandard\nWide\nCentered Window"
+  },
+  {
+   "default": "Comfortable",
+   "fieldname": "density",
+   "fieldtype": "Select",
+   "label": "Spacing",
+   "options": "Comfortable\nCompact"
+  },
+  {
+   "default": "Dropdown",
+   "fieldname": "topic_style",
+   "fieldtype": "Select",
+   "label": "Topic Picker",
+   "options": "Dropdown\nChips\nGrid"
+  },
+  {
+   "fieldname": "tab_general",
+   "fieldtype": "Tab Break",
+   "label": "Panel Content"
+  },
+  {
+   "default": "How can we help?",
+   "fieldname": "widget_title",
+   "fieldtype": "Data",
+   "label": "Panel Title"
+  },
+  {
+   "default": "Ask a question or report a problem. Our team replies right here.",
+   "fieldname": "welcome_text",
+   "fieldtype": "Small Text",
+   "label": "Welcome Text"
+  },
+  {
+   "default": "1",
+   "fieldname": "show_welcome",
+   "fieldtype": "Check",
+   "label": "Show Welcome Text"
+  },
+  {
+   "fieldname": "cb_g",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Home",
+   "fieldname": "default_tab",
+   "fieldtype": "Select",
+   "label": "Open On",
+   "options": "Home\nNew Ticket\nMy Tickets\nHelp Articles"
+  },
+  {
+   "default": "1",
+   "fieldname": "capture_context",
+   "fieldtype": "Check",
+   "label": "Attach Current Screen Automatically"
+  },
+  {
+   "default": "Thanks! Our team will get back to you shortly.",
+   "fieldname": "success_message",
+   "fieldtype": "Small Text",
+   "label": "Message after Sending"
+  },
+  {
+   "fieldname": "sb_defaults",
+   "fieldtype": "Section Break",
+   "label": "Defaults"
+  },
+  {
+   "default": "Medium",
+   "fieldname": "default_priority",
+   "fieldtype": "Select",
+   "label": "Default Priority",
+   "options": "Low\nMedium\nHigh\nUrgent"
+  },
+  {
+   "description": "Used when the topic has no team",
+   "fieldname": "default_team",
+   "fieldtype": "Link",
+   "label": "Default Team",
+   "options": "HelpDesk Team"
+  },
+  {
+   "fieldname": "setup_html",
+   "fieldtype": "HTML",
+   "label": "Setup"
+  },
+  {
+   "fieldname": "tab_notify",
+   "fieldtype": "Tab Break",
+   "label": "Notifications"
+  },
+  {
+   "fieldname": "sb_rt",
+   "fieldtype": "Section Break",
+   "label": "Real-time Pop-ups"
+  },
+  {
+   "default": "1",
+   "fieldname": "realtime_toast",
+   "fieldtype": "Check",
+   "label": "Show Pop-up Alerts Instantly"
+  },
+  {
+   "default": "1",
+   "fieldname": "play_sound",
+   "fieldtype": "Check",
+   "label": "Play a Sound"
+  },
+  {
+   "default": "Chime",
+   "depends_on": "play_sound",
+   "fieldname": "sound",
+   "fieldtype": "Select",
+   "label": "Sound",
+   "options": "Chime\nPop\nDing"
+  },
+  {
+   "fieldname": "cb_rt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "description": "Shown even when the tab is in the background (users are asked once for permission)",
+   "fieldname": "desktop_notifications",
+   "fieldtype": "Check",
+   "label": "Browser / Desktop Notifications"
+  },
+  {
+   "default": "7",
+   "fieldname": "toast_seconds",
+   "fieldtype": "Int",
+   "label": "Pop-up Duration (Seconds)"
+  },
+  {
+   "fieldname": "sb_events",
+   "fieldtype": "Section Break",
+   "label": "Who Gets Notified"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_agents_new",
+   "fieldtype": "Check",
+   "label": "Agents: New Ticket"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_agents_reply",
+   "fieldtype": "Check",
+   "label": "Agents: User Replied"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_agents_assign",
+   "fieldtype": "Check",
+   "label": "Agents: Ticket Assigned"
+  },
+  {
+   "fieldname": "cb_ev",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_user_reply",
+   "fieldtype": "Check",
+   "label": "Users: Support Replied"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_user_status",
+   "fieldtype": "Check",
+   "label": "Users: Resolved / Waiting on You"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_managers_on_breach",
+   "fieldtype": "Check",
+   "label": "Managers: Missed Targets"
+  },
+  {
+   "fieldname": "sb_mail",
+   "fieldtype": "Section Break",
+   "label": "Email"
+  },
+  {
+   "fieldname": "notify_email",
+   "fieldtype": "Check",
+   "label": "Also Send Emails"
+  },
+  {
+   "fieldname": "tab_assign",
+   "fieldtype": "Tab Break",
+   "label": "Assignment & Targets"
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_assign",
+   "fieldtype": "Check",
+   "label": "Auto-assign New Tickets"
+  },
+  {
+   "default": "Least Open Tickets",
+   "fieldname": "assignment_rule",
+   "fieldtype": "Select",
+   "label": "Assignment Rule",
+   "options": "Least Open Tickets\nRound Robin"
+  },
+  {
+   "fieldname": "sla_rules",
+   "fieldtype": "Table",
+   "label": "Response & Resolution Targets",
+   "options": "HelpDesk Response Target"
+  },
+  {
+   "default": "1",
+   "fieldname": "pause_sla_on_waiting",
+   "fieldtype": "Check",
+   "label": "Pause the Clock while Waiting on User"
+  },
+  {
+   "default": "3",
+   "description": "Resolved tickets with no reply from the user are closed automatically",
+   "fieldname": "auto_close_days",
+   "fieldtype": "Int",
+   "label": "Close Resolved Tickets After (Days)"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-12 09:22:20.517066",
+ "modified_by": "Administrator",
+ "module": "HelpDesk",
+ "name": "HelpDesk Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HelpDesk Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HelpDesk Agent"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

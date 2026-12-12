@@ -1,0 +1,190 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"WfqiVK1vmE\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Help Desk</b></span>\", \"col\": 12}}, {\"id\": \"HghL3qE20q\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Support Desk\", \"col\": 3}}, {\"id\": \"9zaPPqQ9LX\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Help Desk Dashboard\", \"col\": 3}}, {\"id\": \"zVLzHfUjzD\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"HelpDesk Ticket\", \"col\": 3}}, {\"id\": \"gCBKf0KlRv\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Knowledge Base\", \"col\": 3}}, {\"id\": \"BJkxkeQrKt\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"s5qUK5alS0\", \"type\": \"card\", \"data\": {\"card_name\": \"Tickets\", \"col\": 4}}, {\"id\": \"NPSAz09U3v\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}, {\"id\": \"fDy6NFhngP\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "creation": "2026-12-11 15:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "support",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "HelpDesk",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Tickets",
+   "link_count": 3,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "HelpDesk Ticket",
+   "link_count": 0,
+   "link_to": "HelpDesk Ticket",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "HelpDesk Article",
+   "link_count": 0,
+   "link_to": "HelpDesk Article",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "HelpDesk Canned Response",
+   "link_count": 0,
+   "link_to": "HelpDesk Canned Response",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup",
+   "link_count": 3,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "HelpDesk Settings",
+   "link_count": 0,
+   "link_to": "HelpDesk Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "HelpDesk Team",
+   "link_count": 0,
+   "link_to": "HelpDesk Team",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "HelpDesk Topic",
+   "link_count": 0,
+   "link_to": "HelpDesk Topic",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 3,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "HelpDesk Ticket Register",
+   "link_count": 0,
+   "link_to": "HelpDesk Ticket Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "HelpDesk Agent Performance",
+   "link_count": 0,
+   "link_to": "HelpDesk Agent Performance",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "HelpDesk Target Compliance",
+   "link_count": 0,
+   "link_to": "HelpDesk Target Compliance",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  }
+ ],
+ "modified": "2026-12-11 15:00:00",
+ "modified_by": "Administrator",
+ "module": "HelpDesk",
+ "name": "HelpDesk",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "HelpDesk Agent"
+  },
+  {
+   "role": "HelpDesk Manager"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 31.0,
+ "shortcuts": [
+  {
+   "color": "Purple",
+   "label": "Support Desk",
+   "link_to": "helpdesk-support",
+   "type": "Page"
+  },
+  {
+   "color": "Pink",
+   "label": "Help Desk Dashboard",
+   "link_to": "helpdesk-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Blue",
+   "label": "HelpDesk Ticket",
+   "link_to": "HelpDesk Ticket",
+   "type": "DocType",
+   "doc_view": "List"
+  },
+  {
+   "color": "Green",
+   "label": "Knowledge Base",
+   "link_to": "HelpDesk Article",
+   "type": "DocType",
+   "doc_view": "List"
+  }
+ ],
+ "title": "HelpDesk"
+}

@@ -1,0 +1,8 @@
+[pre_model_sync]
+fibersoft_helpdesk.patches.v1_2_fibersoft_namespace
+fibersoft_helpdesk.patches.v1_4_helpdesk_namespace
+
+[post_model_sync]
+fibersoft_helpdesk.patches.v1_1_modern_icons
+fibersoft_helpdesk.patches.v1_3_button_options
+fibersoft_helpdesk.patches.v1_4_show_on_mobile
